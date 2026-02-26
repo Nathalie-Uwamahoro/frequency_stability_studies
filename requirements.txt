@@ -1,0 +1,5 @@
+andes
+numpy
+matplotlib
+pandas
+openpyxl
